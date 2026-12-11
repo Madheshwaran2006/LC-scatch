@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Madheshwaran2006/LC-scatch/tree/master/2301-match-substring-after-replacement) |
+| [3983-subsequence-after-one-replacement](https://github.com/Madheshwaran2006/LC-scatch/tree/master/3983-subsequence-after-one-replacement) |
 ## String Matching
 |  |
 | ------- |
@@ -28,4 +29,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/Madheshwaran2006/LC-scatch/tree/master/2295-replace-elements-in-an-array) |
+## Two Pointers
+|  |
+| ------- |
+| [3983-subsequence-after-one-replacement](https://github.com/Madheshwaran2006/LC-scatch/tree/master/3983-subsequence-after-one-replacement) |
 <!---LeetCode Topics End-->
