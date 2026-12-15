@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Madheshwaran2006/LC-scatch/tree/master/1992-find-all-groups-of-farmland) |
 | [2256-minimum-average-difference](https://github.com/Madheshwaran2006/LC-scatch/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Madheshwaran2006/LC-scatch/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Madheshwaran2006/LC-scatch/tree/master/2301-match-substring-after-replacement) |
@@ -33,4 +34,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3983-subsequence-after-one-replacement](https://github.com/Madheshwaran2006/LC-scatch/tree/master/3983-subsequence-after-one-replacement) |
+## Depth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Madheshwaran2006/LC-scatch/tree/master/1992-find-all-groups-of-farmland) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Madheshwaran2006/LC-scatch/tree/master/1992-find-all-groups-of-farmland) |
+## Matrix
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Madheshwaran2006/LC-scatch/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
