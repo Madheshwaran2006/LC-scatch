@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0046-permutations](https://github.com/Madheshwaran2006/LC-scatch/tree/master/0046-permutations) |
 | [1992-find-all-groups-of-farmland](https://github.com/Madheshwaran2006/LC-scatch/tree/master/1992-find-all-groups-of-farmland) |
 | [2256-minimum-average-difference](https://github.com/Madheshwaran2006/LC-scatch/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Madheshwaran2006/LC-scatch/tree/master/2295-replace-elements-in-an-array) |
@@ -56,4 +57,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Madheshwaran2006/LC-scatch/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Backtracking
+|  |
+| ------- |
+| [0046-permutations](https://github.com/Madheshwaran2006/LC-scatch/tree/master/0046-permutations) |
 <!---LeetCode Topics End-->
