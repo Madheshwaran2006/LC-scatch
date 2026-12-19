@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0046-permutations](https://github.com/Madheshwaran2006/LC-scatch/tree/master/0046-permutations) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Madheshwaran2006/LC-scatch/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Madheshwaran2006/LC-scatch/tree/master/1992-find-all-groups-of-farmland) |
 | [2256-minimum-average-difference](https://github.com/Madheshwaran2006/LC-scatch/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Madheshwaran2006/LC-scatch/tree/master/2295-replace-elements-in-an-array) |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Madheshwaran2006/LC-scatch/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2301-match-substring-after-replacement](https://github.com/Madheshwaran2006/LC-scatch/tree/master/2301-match-substring-after-replacement) |
 | [3983-subsequence-after-one-replacement](https://github.com/Madheshwaran2006/LC-scatch/tree/master/3983-subsequence-after-one-replacement) |
 ## String Matching
@@ -38,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Madheshwaran2006/LC-scatch/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3983-subsequence-after-one-replacement](https://github.com/Madheshwaran2006/LC-scatch/tree/master/3983-subsequence-after-one-replacement) |
 ## Depth-First Search
 |  |
