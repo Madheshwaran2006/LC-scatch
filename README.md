@@ -97,4 +97,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Madheshwaran2006/LC-scatch/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Math
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Madheshwaran2006/LC-scatch/tree/master/0319-bulb-switcher) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Madheshwaran2006/LC-scatch/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
