@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2262-total-appeal-of-a-string](https://github.com/Madheshwaran2006/LC-scatch/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/Madheshwaran2006/LC-scatch/tree/master/2301-match-substring-after-replacement) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Madheshwaran2006/LC-scatch/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/Madheshwaran2006/LC-scatch/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/Madheshwaran2006/LC-scatch/tree/master/3983-subsequence-after-one-replacement) |
 ## String Matching
 |  |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/Madheshwaran2006/LC-scatch/tree/master/2295-replace-elements-in-an-array) |
+| [3894-traffic-signal-color](https://github.com/Madheshwaran2006/LC-scatch/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0319-bulb-switcher](https://github.com/Madheshwaran2006/LC-scatch/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/Madheshwaran2006/LC-scatch/tree/master/0672-bulb-switcher-ii) |
+| [3894-traffic-signal-color](https://github.com/Madheshwaran2006/LC-scatch/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
 |  |
 | ------- |
